@@ -62,8 +62,8 @@
       "id": "employer_letter",
       "category": "ties",
       "title": "İşveren yazısı / izin onayı",
-      "description": "Şirket antetli kağıdında, konsolosluk adına hitaben yazılmış yazı. İçermesi gerekenler: kişisel ve pasaport bilgilerin, işe başlama tarihin ve unvanın, seyahatin amacı ve süresi, izin süresi ve ücretli/ücretsiz olduğu, işverenin iletişim bilgileri, imzalayanın adı ve unvanı.",
-      "howToGet": "İnsan kaynaklarından veya yöneticinden istenir. Yukarıdaki maddelerin hepsini içerdiğini kontrol et.",
+      "description": "Şirket antetli kağıdında, konsolosluk adına hitaben yazılmış yazı. İçermesi gerekenler: kişisel ve pasaport bilgileriniz, işe başlama tarihiniz ve unvanınız, seyahatin amacı ve süresi, izin süresi ve ücretli/ücretsiz olduğu, işverenin iletişim bilgileri, imzalayanın adı ve unvanı.",
+      "howToGet": "İnsan kaynaklarından veya yöneticinizden istenir. Yukarıdaki maddelerin hepsini içerdiğini kontrol edin.",
       "copyType": "colorCopy",
       "isProDetail": true
     },
@@ -71,7 +71,7 @@
       "id": "sgk_entry_declaration",
       "category": "ties",
       "title": "SGK sigortalı işe giriş bildirgesi",
-      "description": "Mevcut işyerinde işe girişini gösteren SGK bildirgesi.",
+      "description": "Mevcut işyerinizde işe girişinizi gösteren SGK bildirgesi.",
       "howToGet": "e-Devlet'te SGK hizmetleri altından alınır. TODO: hizmetin tam adını doğrula.",
       "copyType": "colorCopy",
       "isProDetail": true
@@ -80,7 +80,7 @@
       "id": "sgk_service_record",
       "category": "ties",
       "title": "SGK tescil ve hizmet dökümü (karekodlu)",
-      "description": "Sigorta geçmişini gösteren, okunabilir karekodlu döküm.",
+      "description": "Sigorta geçmişinizi gösteren, okunabilir karekodlu döküm.",
       "howToGet": "e-Devlet'te 'SGK Tescil ve Hizmet Dökümü' hizmetinden barkodlu/karekodlu olarak indirilir.",
       "copyType": "colorCopy",
       "isProDetail": true
@@ -125,7 +125,7 @@
       "id": "farmer_certificate",
       "category": "ties",
       "title": "Çiftçilik belgesi",
-      "description": "Çiftçi olduğunu gösteren belge, örneğin ziraat odası belgesi.",
+      "description": "Çiftçi olduğunuzu gösteren belge, örneğin ziraat odası belgesi.",
       "howToGet": "Bağlı olunan ziraat odasından alınır.",
       "copyType": "colorCopy",
       "isProDetail": true
@@ -152,7 +152,7 @@
       "id": "other_ties",
       "category": "ties",
       "title": "Türkiye'ye bağlılığı gösteren diğer belgeler",
-      "description": "Çalışmıyorsan Türkiye'ye dönüş bağını gösteren belgeler: örneğin bakım verdiğin birinin olduğunu, ev veya mülk sahibi olduğunu ya da çocuklarının okula gittiğini gösteren belgeler.",
+      "description": "Çalışmıyorsanız Türkiye'ye dönüş bağınızı gösteren belgeler: örneğin bakım verdiğiniz birinin olduğunu, ev veya mülk sahibi olduğunuzu ya da çocuklarınızın okula gittiğini gösteren belgeler.",
       "howToGet": "Tapu (e-Devlet → Tapu Bilgileri Sorgulama), çocuğun öğrenci belgesi (e-Devlet → e-Okul) gibi belgeler kullanılabilir.",
       "copyType": "colorCopy",
       "isProDetail": true
@@ -161,7 +161,7 @@
       "id": "financial_means",
       "category": "financial",
       "title": "Maddi durum kanıtı",
-      "description": "Şunlardan biri: son 3 aya ait banka hesap dökümleri, çalışıyorsan son 3 maaş bordrosu, ya da varsa emekli maaşı belgesi.",
+      "description": "Şunlardan biri: son 3 aya ait banka hesap dökümleri, çalışıyorsanız son 3 maaş bordrosu, ya da varsa emekli maaşı belgesi.",
       "howToGet": "Banka dökümü bankanın şubesinden veya internet bankacılığından alınır. Bordro işverenden, emeklilik belgesi e-Devlet'ten alınır.",
       "copyType": "colorCopy",
       "isProDetail": false
@@ -170,7 +170,7 @@
       "id": "accommodation_proof",
       "category": "travel",
       "title": "Konaklama kanıtı",
-      "description": "Kalacağın yeri gösteren belge, örneğin otel rezervasyonu.",
+      "description": "Kalacağınız yeri gösteren belge, örneğin otel rezervasyonu.",
       "howToGet": "Otel rezervasyon sitelerinden ücretsiz iptalli rezervasyon yapılabilir.",
       "copyType": "colorCopy",
       "isProDetail": false
@@ -179,7 +179,7 @@
       "id": "travel_reservation",
       "category": "travel",
       "title": "Gidiş-dönüş seyahat rezervasyonu",
-      "description": "Senin adına yapılmış gidiş-dönüş rezervasyonu ya da seyahat planını gösteren başka bir belge. Ödenmiş bilet şart değil.",
+      "description": "Sizin adınıza yapılmış gidiş-dönüş rezervasyonu ya da seyahat planınızı gösteren başka bir belge. Ödenmiş bilet şart değil.",
       "howToGet": "Havayolu veya seyahat acentesinden rezervasyon alınır.",
       "copyType": "colorCopy",
       "isProDetail": false
@@ -188,7 +188,7 @@
       "id": "travel_insurance",
       "category": "travel",
       "title": "Seyahat sağlık sigortası",
-      "description": "Senin adına, tüm Schengen ülkelerini ve kalışın tamamını kapsayan, en az 30.000 € teminatlı sigorta. Hastane, tedavi, acil bakım, ilaç ve ülkeye geri dönüşü (vefat halinde dahil) kapsamalı.",
+      "description": "Sizin adınıza, tüm Schengen ülkelerini ve kalışın tamamını kapsayan, en az 30.000 € teminatlı sigorta. Hastane, tedavi, acil bakım, ilaç ve ülkeye geri dönüşü (vefat halinde dahil) kapsamalı.",
       "howToGet": "Sigorta şirketlerinden veya acentelerden 'Schengen seyahat sağlık sigortası' olarak alınır.",
       "copyType": "colorCopy",
       "rules": [ { "type": "minCoverageEur", "value": 30000 } ],
