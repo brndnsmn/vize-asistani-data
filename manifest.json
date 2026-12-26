@@ -1,0 +1,9 @@
+{
+  "dataVersion": 1,
+  "updatedAt": "2026-12-27",
+  "countries": [
+    { "code": "NL", "name": "Hollanda", "file": "countries/NL.json" }
+  ],
+  "providersFile": "providers.json",
+  "documentsFile": "documents.json"
+}

@@ -1,0 +1,15 @@
+{
+  "providers": [
+    {
+      "id": "vfs_global",
+      "name": "VFS Global",
+      "website": "https://visa.vfsglobal.com/tur/tr/nld/",
+      "appointmentUrl": "https://visa.vfsglobal.com/tur/tr/nld/",
+      "cities": [],
+      "sourceUrl": "https://www.eeas.europa.eu/delegations/turkiye/vize_tr",
+      "lastVerified": "2026-12-27",
+      "verified": false,
+      "note": "TODO: Randevu linkini ve şehir listesini VFS Global'in Hollanda sayfasından doğrula."
+    }
+  ]
+}

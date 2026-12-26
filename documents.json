@@ -1,0 +1,234 @@
+{
+  "categories": [
+    { "id": "identity", "title": "Kimlik ve başvuru" },
+    { "id": "ties", "title": "İş / okul / Türkiye'ye bağlılık" },
+    { "id": "financial", "title": "Maddi durum" },
+    { "id": "travel", "title": "Seyahat ve konaklama" },
+    { "id": "minor", "title": "Reşit olmayan çocuk" }
+  ],
+  "documents": [
+    {
+      "id": "application_form",
+      "category": "identity",
+      "title": "Online başvuru formu",
+      "description": "Konsolosluğun online sisteminde doldurulan, benzersiz kodlu başvuru formunun çıktısı. Formu başvuru sahibi kendisi doldurur.",
+      "howToGet": "Konsolosluğun/başvuru merkezinin online başvuru sisteminden doldurulur, yazdırılıp randevuya götürülür.",
+      "copyType": "original",
+      "isProDetail": false
+    },
+    {
+      "id": "passport",
+      "category": "identity",
+      "title": "Pasaport",
+      "description": "Son 10 yıl içinde verilmiş, en az 2 boş vize sayfası olan, Schengen'den ayrılış tarihinden sonra en az 3 ay daha geçerli ve imzalı pasaport.",
+      "howToGet": "Süresi yetmiyorsa nüfus müdürlüğünden e-Devlet üzerinden randevu alarak yenilenir.",
+      "copyType": "original",
+      "rules": [
+        { "type": "minValidityAfterReturnMonths", "value": 3 },
+        { "type": "maxIssuedYearsAgo", "value": 10 },
+        { "type": "minEmptyPages", "value": 2 }
+      ],
+      "isProDetail": false
+    },
+    {
+      "id": "photo",
+      "category": "identity",
+      "title": "Biyometrik fotoğraf",
+      "description": "Renkli, son 6 ay içinde çekilmiş, 3,5 x 4,5 cm, beyaz veya açık renk fonlu fotoğraf.",
+      "howToGet": "Herhangi bir fotoğrafçıda 'Schengen vize fotoğrafı' olarak çektirilir.",
+      "copyType": "original",
+      "rules": [ { "type": "maxAgeDays", "value": 180 } ],
+      "isProDetail": false
+    },
+    {
+      "id": "proof_of_residence",
+      "category": "identity",
+      "title": "Türkiye'de yasal ikamet kanıtı",
+      "description": "Türk vatandaşları için pasaport yeterlidir. Yabancı uyruklular için Schengen'den ayrılıştan sonra en az 3 ay geçerli Türkiye ikamet izni.",
+      "howToGet": "Türk vatandaşıysanız ek belge gerekmez. İkamet izni Göç İdaresi'nden alınır.",
+      "copyType": "originalAndColorCopy",
+      "isProDetail": false
+    },
+    {
+      "id": "civil_registry_full",
+      "category": "identity",
+      "title": "Tam tekmil vukuatlı nüfus kayıt örneği",
+      "description": "Aile bağlarını ve medeni durum değişikliklerini gösteren tam nüfus kayıt örneği.",
+      "howToGet": "e-Devlet'te nüfus kayıt örneği hizmetinden 'tam tekmil' / 'vukuatlı' seçeneğiyle alınır. TODO: hizmetin tam adını doğrula.",
+      "copyType": "colorCopy",
+      "isProDetail": false
+    },
+    {
+      "id": "employer_letter",
+      "category": "ties",
+      "title": "İşveren yazısı / izin onayı",
+      "description": "Şirket antetli kağıdında, konsolosluk adına hitaben yazılmış yazı. İçermesi gerekenler: kişisel ve pasaport bilgilerin, işe başlama tarihin ve unvanın, seyahatin amacı ve süresi, izin süresi ve ücretli/ücretsiz olduğu, işverenin iletişim bilgileri, imzalayanın adı ve unvanı.",
+      "howToGet": "İnsan kaynaklarından veya yöneticinden istenir. Yukarıdaki maddelerin hepsini içerdiğini kontrol et.",
+      "copyType": "colorCopy",
+      "isProDetail": true
+    },
+    {
+      "id": "sgk_entry_declaration",
+      "category": "ties",
+      "title": "SGK sigortalı işe giriş bildirgesi",
+      "description": "Mevcut işyerinde işe girişini gösteren SGK bildirgesi.",
+      "howToGet": "e-Devlet'te SGK hizmetleri altından alınır. TODO: hizmetin tam adını doğrula.",
+      "copyType": "colorCopy",
+      "isProDetail": true
+    },
+    {
+      "id": "sgk_service_record",
+      "category": "ties",
+      "title": "SGK tescil ve hizmet dökümü (karekodlu)",
+      "description": "Sigorta geçmişini gösteren, okunabilir karekodlu döküm.",
+      "howToGet": "e-Devlet'te 'SGK Tescil ve Hizmet Dökümü' hizmetinden barkodlu/karekodlu olarak indirilir.",
+      "copyType": "colorCopy",
+      "isProDetail": true
+    },
+    {
+      "id": "chamber_of_commerce_extract",
+      "category": "ties",
+      "title": "Ticaret odası kaydı",
+      "description": "Şirketin kayıtlı olduğu ticaret odasından alınan kayıt belgesi.",
+      "howToGet": "Bağlı olunan ticaret odasından (çoğu odada online) alınır.",
+      "copyType": "colorCopy",
+      "isProDetail": true
+    },
+    {
+      "id": "trade_registry_gazette",
+      "category": "ties",
+      "title": "Ticaret sicil kaydı",
+      "description": "Şirketin ticaret sicil kaydını gösteren belge.",
+      "howToGet": "Ticaret sicil müdürlüğünden veya Ticaret Sicil Gazetesi arşivinden alınır.",
+      "copyType": "colorCopy",
+      "isProDetail": true
+    },
+    {
+      "id": "company_tax_statement",
+      "category": "ties",
+      "title": "Şirketin ödediği vergilere ilişkin belge",
+      "description": "Şirketin vergi ödemelerini gösteren belge.",
+      "howToGet": "Vergi dairesinden veya mali müşavirden istenir. TODO: e-Devlet/GİB üzerinden alınabilen belge adını doğrula.",
+      "copyType": "colorCopy",
+      "isProDetail": true
+    },
+    {
+      "id": "activity_certificate",
+      "category": "ties",
+      "title": "Faaliyet belgesi",
+      "description": "Şirketin faal olduğunu gösteren güncel belge.",
+      "howToGet": "Bağlı olunan ticaret odasından alınır.",
+      "copyType": "colorCopy",
+      "isProDetail": true
+    },
+    {
+      "id": "farmer_certificate",
+      "category": "ties",
+      "title": "Çiftçilik belgesi",
+      "description": "Çiftçi olduğunu gösteren belge, örneğin ziraat odası belgesi.",
+      "howToGet": "Bağlı olunan ziraat odasından alınır.",
+      "copyType": "colorCopy",
+      "isProDetail": true
+    },
+    {
+      "id": "student_certificate_yok",
+      "category": "ties",
+      "title": "YÖK öğrenci belgesi (karekodlu)",
+      "description": "Üniversite öğrencileri için okunabilir karekodlu öğrenci belgesi.",
+      "howToGet": "e-Devlet'te 'YÖK Öğrenci Belgesi Sorgulama' hizmetinden alınır.",
+      "copyType": "colorCopy",
+      "isProDetail": true
+    },
+    {
+      "id": "student_card",
+      "category": "ties",
+      "title": "Öğrenci kartı",
+      "description": "Üniversite dışındaki öğrenciler için öğrenci kartı.",
+      "howToGet": "Okuldan alınır.",
+      "copyType": "colorCopy",
+      "isProDetail": true
+    },
+    {
+      "id": "other_ties",
+      "category": "ties",
+      "title": "Türkiye'ye bağlılığı gösteren diğer belgeler",
+      "description": "Çalışmıyorsan Türkiye'ye dönüş bağını gösteren belgeler: örneğin bakım verdiğin birinin olduğunu, ev veya mülk sahibi olduğunu ya da çocuklarının okula gittiğini gösteren belgeler.",
+      "howToGet": "Tapu (e-Devlet → Tapu Bilgileri Sorgulama), çocuğun öğrenci belgesi (e-Devlet → e-Okul) gibi belgeler kullanılabilir.",
+      "copyType": "colorCopy",
+      "isProDetail": true
+    },
+    {
+      "id": "financial_means",
+      "category": "financial",
+      "title": "Maddi durum kanıtı",
+      "description": "Şunlardan biri: son 3 aya ait banka hesap dökümleri, çalışıyorsan son 3 maaş bordrosu, ya da varsa emekli maaşı belgesi.",
+      "howToGet": "Banka dökümü bankanın şubesinden veya internet bankacılığından alınır. Bordro işverenden, emeklilik belgesi e-Devlet'ten alınır.",
+      "copyType": "colorCopy",
+      "isProDetail": false
+    },
+    {
+      "id": "accommodation_proof",
+      "category": "travel",
+      "title": "Konaklama kanıtı",
+      "description": "Kalacağın yeri gösteren belge, örneğin otel rezervasyonu.",
+      "howToGet": "Otel rezervasyon sitelerinden ücretsiz iptalli rezervasyon yapılabilir.",
+      "copyType": "colorCopy",
+      "isProDetail": false
+    },
+    {
+      "id": "travel_reservation",
+      "category": "travel",
+      "title": "Gidiş-dönüş seyahat rezervasyonu",
+      "description": "Senin adına yapılmış gidiş-dönüş rezervasyonu ya da seyahat planını gösteren başka bir belge. Ödenmiş bilet şart değil.",
+      "howToGet": "Havayolu veya seyahat acentesinden rezervasyon alınır.",
+      "copyType": "colorCopy",
+      "isProDetail": false
+    },
+    {
+      "id": "travel_insurance",
+      "category": "travel",
+      "title": "Seyahat sağlık sigortası",
+      "description": "Senin adına, tüm Schengen ülkelerini ve kalışın tamamını kapsayan, en az 30.000 € teminatlı sigorta. Hastane, tedavi, acil bakım, ilaç ve ülkeye geri dönüşü (vefat halinde dahil) kapsamalı.",
+      "howToGet": "Sigorta şirketlerinden veya acentelerden 'Schengen seyahat sağlık sigortası' olarak alınır.",
+      "copyType": "colorCopy",
+      "rules": [ { "type": "minCoverageEur", "value": 30000 } ],
+      "isProDetail": false
+    },
+    {
+      "id": "minor_birth_certificate",
+      "category": "minor",
+      "title": "Çocuğun doğum kaydı örneği",
+      "description": "Çocuğun güncel doğum kaydı örneği.",
+      "howToGet": "e-Devlet veya nüfus müdürlüğünden alınır.",
+      "copyType": "original",
+      "isProDetail": true
+    },
+    {
+      "id": "parental_consent",
+      "category": "minor",
+      "title": "Noter onaylı muvafakatname",
+      "description": "Seyahate katılmayan ebeveyn(ler)in veya vasinin imzaladığı, noter onaylı izin belgesi.",
+      "howToGet": "Herhangi bir noterde düzenlenir.",
+      "copyType": "original",
+      "isProDetail": true
+    },
+    {
+      "id": "non_traveling_parent_passport",
+      "category": "minor",
+      "title": "Gitmeyen ebeveynin pasaport kopyası",
+      "description": "Seyahate katılmayan ebeveyn(ler)in veya vasinin imzalı ve geçerli pasaportunun kopyası. Geçerli Schengen vizesi varsa vize sayfasının kopyası da eklenir.",
+      "howToGet": "Pasaportun renkli fotokopisi.",
+      "copyType": "colorCopy",
+      "isProDetail": true
+    },
+    {
+      "id": "sole_custody_proof",
+      "category": "minor",
+      "title": "Tek başına velayet belgesi (noter onaylı)",
+      "description": "Velayet tek ebeveyndeyse bunu gösteren, noter onaylı belge. Ebeveynlerden biri vefat ettiyse ölüm belgesi, vasi atandıysa vasilik belgesi, mahkeme kararı varsa çocuğun seyahatine izin veren karar.",
+      "howToGet": "Mahkeme kararı / nüfus kayıtları; noterden onaylatılır.",
+      "copyType": "original",
+      "isProDetail": true
+    }
+  ]
+}
